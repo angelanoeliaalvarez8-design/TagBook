@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis apuntes | TagBook</title>
+    <link rel="stylesheet" href="TagBook.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <h1>TagBook</h1>
+
+        <nav>
+            <ul>
+                <li><a href="TagBook.html">Inicio</a></li>
+                <li><a href="TagBook-Perfil.html">Perfil</a></li>
+                <li><a href="TagBook-Glosario.html">Glosario</a></li>
+                <li><a href="TagBook-Apuntes.html" class="activo">Apuntes</a></li>
+                <li><a href="TagBook-Configuración.html">Configuración</a></li>
+                <li><a href="Apariencia.html">Apariencia</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="contenido">
+
+        <section id="paginaApuntes">
+
+            <header class="encabezado-apuntes">
+                <div>
+                    <h1>Mi cuaderno 🌷</h1>
+                    <p>Un espacio para guardar tus ideas y conocimientos.</p>
+                </div>
+
+                <button class="boton-nuevo-apunte"
+                    onclick="abrirEditor()">
+                    + Nuevo apunte
+                </button>
+            </header>
+
+            <input type="text"
+                id="buscarApunte"
+                class="buscador-apuntes"
+                placeholder="Buscar mis apuntes...">
+
+            <h2 class="titulo-mis-apuntes">Mis Apuntes</h2>
+
+            <div class="lista-apuntes" id="listaApuntes">
+
+                <div class="mensaje-vacio" id="mensajeVacio">
+                    <span>📔</span>
+                    <h3>¡Tu cuaderno está esperando!</h3>
+                    <p>Crea tu primer apunte y comienza a organizar tus ideas.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="editorApunte" class="editor-apunte" hidden>
+
+            <header class="encabezado-editor">
+
+                <header class="encabezado-editor">
+        <button class="boton-volver" onclick="volverApuntes()">← Mis apuntes</button>
+
+        <button type="button" title="Destacar" onclick="cambiarFavorito()">
+        ☆ Favorito
+        </button>
+
+        <button type="button" title="Eliminar" onclick="eliminarApunteActual()">
+        🗑 Eliminar
+        </button>
+
+        <button class="boton-guardar" onclick="guardarApunte()">
+        Guardar apunte
+        </button>
+        </header>
+
+            <div class="barra-herramientas">
+
+                <select id="tipoLetra" aria-label="Tipografía">
+                    <option value="Arial">Arial</option>
+                    <option value="Georgia">Georgia</option>
+                    <option value="Verdana">Verdana</option>
+                    <option value="cursive">Cursiva</option>
+                    <option value="monospace">Monoespaciada</option>
+                </select>
+
+                <select id="tamanoLetra" aria-label="Tamaño de letra">
+                    <option value="16px">Normal</option>
+                    <option value="20px">Grande</option>
+                    <option value="24px">Muy grande</option>
+                    <option value="30px">Extra grande</option>
+                </select>
+
+                <button type="button" onclick="formatearTexto('bold')"
+                    title="Negrita"><b>N</b></button>
+
+                <button type="button" onclick="formatearTexto('italic')"
+                    title="Cursiva"><i>K</i></button>
+
+                <button type="button" onclick="formatearTexto('underline')"
+                    title="Subrayado"><u>S</u></button>
+
+                <label class="selector-color">
+                    Letra
+                    <input type="color" id="colorLetra" value="#2F3B59">
+                </label>
+
+                <label class="selector-color">
+                    Hoja
+                    <input type="color" id="colorHoja" value="#FFFAFC">
+                </label>
+
+                <select id="tipoHoja" aria-label="Formato de página">
+                    <option value="puntos">Puntitos</option>
+                    <option value="lineas">Líneas</option>
+                    <option value="cuadricula">Cuadrícula</option>
+                    <option value="lisa">Lisa</option>
+                </select>
+
+                <select id="colorResaltado" aria-label="Color de resaltado">
+                    <option value="#F7B7D2">Resaltado rosado</option>
+                    <option value="#DCC5FA">Resaltado lavanda</option>
+                    <option value="#F5F0B5">Resaltado amarillo</option>
+                </select>
+
+                <button type="button" onclick="insertarEmoji('🌸')">🌸</button>
+                <button type="button" onclick="insertarEmoji('⭐')">⭐</button>
+                <button type="button" onclick="insertarEmoji('💗')">💗</button>
+
+            </div>
+
+            <div class="cuaderno">
+
+                <div class="anillos-cuaderno">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="hoja-cuaderno" id="hojaCuaderno">
+
+                    <input type="text"
+                        id="tituloApunte"
+                        class="titulo-hoja"
+                        placeholder="Escribe el título de tu apunte...">
+
+                    <select id="categoriaApunte" class="categoria-hoja">
+                        <option value="HTML">HTML</option>
+                        <option value="CSS">CSS</option>
+                        <option value="JavaScript">JavaScript</option>
+                        <option value="Otros">Otros</option>
+                    </select>
+
+                    <div id="contenidoApunte"
+                        class="contenido-escrito"
+                        contenteditable="true"
+                        data-placeholder="Comienza a escribir aquí...">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="TagBook.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TagBook</title>
+    <link rel="stylesheet" href="TagBook.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h1 class="logo">TagBook</h1>
+
+        <nav>
+            <ul>
+                <li><a href="TagBook.html" class="activo"
+                    data-es="Inicio" data-en="Home">Inicio</a></li>
+
+                <li><a href="TagBook-Perfil.html"
+                    data-es="Perfil" data-en="Profile">Perfil</a></li>
+
+                <li><a href="TagBook-Glosario.html"
+                    data-es="Glosario" data-en="Glossary">Glosario</a></li>
+
+                <li><a href="TagBook-Apuntes.html"
+                    data-es="Apuntes" data-en="Notes">Apuntes</a></li>
+
+                <li><a href="TagBook-Configuración.html"
+                    data-es="Configuración" data-en="Settings">Configuración</a></li>
+
+                <li><a href="Apariencia.html"
+                    data-es="Apariencia" data-en="Appearance">Apariencia</a></li>
+            </ul>
+        </nav>
+
+        <a href="index.html" class="cerrar-sesion"
+            data-es="Cerrar Sesión" data-en="Log Out">
+            Cerrar Sesión
+        </a>
+    </aside>
+
+    <main class="contenido">
+
+        <div class="buscador">
+            <input type="text"
+                placeholder="Buscar conceptos..."
+                data-es-placeholder="Buscar conceptos..."
+                data-en-placeholder="Search concepts...">
+        </div>
+
+        <section class="bienvenida">
+            <h2 data-es="Bienvenido a TagBook"
+                data-en="Welcome to TagBook">
+                Bienvenido a TagBook
+            </h2>
+
+            <p data-es="Este espacio fue creado para que puedas investigar tus etiquetas de programación y crear apuntes."
+               data-en="This space was created so you can research programming tags and create notes.">
+                Este espacio fue creado para que puedas investigar tus etiquetas de programación y crear apuntes.
+            </p>
+        </section>
+
+        <section class="introduccion">
+            <h2 data-es="Introducción" data-en="Introduction">
+                Introducción
+            </h2>
+
+            <p data-es="Explora, aprende y organiza tus conocimientos."
+               data-en="Explore, learn and organize your knowledge.">
+                Explora, aprende y organiza tus conocimientos.
+            </p>
+        </section>
+
+        <section class="opciones">
+
+            <a href="TagBook-Categorias.html" class="tarjeta">
+                <span>🔎</span>
+                <h3 data-es="Buscar Concepto" data-en="Search Concepts">
+                    Buscar Concepto
+                </h3>
+                <p data-es="Investiga etiquetas y conceptos de programación."
+                   data-en="Research programming tags and concepts.">
+                    Investiga etiquetas y conceptos de programación.
+                </p>
+            </a>
+
+            <a href="TagBook-Apuntes.html" class="tarjeta">
+                <span>📔</span>
+                <h3 data-es="Mis Apuntes" data-en="My Notes">
+                    Mis Apuntes
+                </h3>
+                <p data-es="Consulta y organiza tus notas personales."
+                   data-en="View and organize your personal notes.">
+                    Consulta y organiza tus notas personales.
+                </p>
+            </a>
+
+            <a href="TagBook-Categorias.html" class="tarjeta">
+                <span>💡</span>
+                <h3 data-es="Ver Ejemplos" data-en="View Examples">
+                    Ver Ejemplos
+                </h3>
+                <p data-es="Consulta algunos ejemplos de programación."
+                   data-en="Explore some programming examples.">
+                    Consulta algunos ejemplos de programación.
+                </p>
+            </a>
+
+        </section>
+
+        <section class="conceptos-destacados">
+
+            <h2 data-es="Conceptos Destacados"
+                data-en="Featured Concepts">
+                Conceptos Destacados
+            </h2>
+
+            <div class="lista-conceptos">
+
+                <article class="concepto">
+                    <span>HTML</span>
+                    <h3 data-es="Estructura de una página"
+                        data-en="Page Structure">
+                        Estructura de una página
+                    </h3>
+                    <p data-es="Lenguaje utilizado para organizar el contenido de una página web."
+                       data-en="Language used to organize the content of a web page.">
+                        Lenguaje utilizado para organizar el contenido de una página web.
+                    </p>
+                </article>
+
+                <article class="concepto">
+                    <span>CSS</span>
+                    <h3 data-es="Diseño y estilos"
+                        data-en="Design and Styles">
+                        Diseño y estilos
+                    </h3>
+                    <p data-es="Permite cambiar los colores, tamaños y distribución de una página."
+                       data-en="It allows you to change the colors, sizes and layout of a page.">
+                        Permite cambiar los colores, tamaños y distribución de una página.
+                    </p>
+                </article>
+
+                <article class="concepto">
+                    <span>JavaScript</span>
+                    <h3 data-es="Interactividad"
+                        data-en="Interactivity">
+                        Interactividad
+                    </h3>
+                    <p data-es="Permite agregar funciones y acciones a una página web."
+                       data-en="It allows you to add functions and actions to a web page.">
+                        Permite agregar funciones y acciones a una página web.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <footer>
+            <p data-es="© 2026 TagBook. Todos los derechos reservados."
+               data-en="© 2026 TagBook. All rights reserved.">
+                © 2026 TagBook. Todos los derechos reservados.
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="TagBook.js"></script>
+
+</body>
+</html>

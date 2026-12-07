@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glosario | TagBook</title>
+    <link rel="stylesheet" href="TagBook.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h1 class="logo">TagBook</h1>
+
+        <nav>
+            <ul>
+                <li><a href="TagBook.html" data-es="Inicio" data-en="Home">Inicio</a></li>
+                <li><a href="TagBook-Perfil.html" data-es="Perfil" data-en="Profile">Perfil</a></li>
+                <li><a href="TagBook-Glosario.html" class="activo" data-es="Glosario" data-en="Glossary">Glosario</a></li>
+                <li><a href="TagBook-Apuntes.html" data-es="Apuntes" data-en="Notes">Apuntes</a></li>
+                <li><a href="TagBook-Configuración.html" data-es="Configuración" data-en="Settings">Configuración</a></li>
+                <li><a href="Apariencia.html" data-es="Apariencia" data-en="Appearance">Apariencia</a></li>
+            </ul>
+        </nav>
+
+        <a href="index.html" class="cerrar-sesion"
+           data-es="Cerrar Sesión" data-en="Log Out">Cerrar Sesión</a>
+    </aside>
+
+    <dialog id="ventanaConcepto">
+        <button class="cerrar" onclick="cerrarConcepto()">✕</button>
+
+        <h2 id="tituloConcepto"></h2>
+
+        <h3 data-es="Definición" data-en="Definition">Definición</h3>
+        <p id="definicionConcepto"></p>
+
+        <h3 data-es="Sintaxis" data-en="Syntax">Sintaxis</h3>
+        <pre><code id="sintaxisConcepto"></code></pre>
+
+        <h3 data-es="Ejemplo" data-en="Example">Ejemplo</h3>
+        <pre><code id="ejemploConcepto"></code></pre>
+    </dialog>
+
+    <main class="contenido">
+
+        <h2 data-es="Glosario de programación"
+            data-en="Programming Glossary">Glosario de programación</h2>
+
+        <p data-es="Explora conceptos y etiquetas de HTML, CSS y JavaScript."
+           data-en="Explore HTML, CSS and JavaScript concepts and tags.">
+            Explora conceptos y etiquetas de HTML, CSS y JavaScript.
+        </p>
+
+        <div class="buscador-glosario">
+            <input
+                type="text"
+                id="buscarConcepto"
+                placeholder="Buscar un concepto..."
+                data-es-placeholder="Buscar un concepto..."
+                data-en-placeholder="Search for a concept..."
+                onkeyup="buscarConceptos()"
+            >
+        </div>
+
+        <section id="resultadosInternet"></section>
+
+        <nav class="categorias">
+            <a href="#html">HTML</a>
+            <a href="#css">CSS</a>
+            <a href="#javascript">JavaScript</a>
+        </nav>
+
+        <div id="catalogoOriginal">
+
+        <!-- HTML -->
+        <section id="html" class="grupo-conceptos">
+            <h2>HTML</h2>
+            <p data-es="Selecciona un concepto para conocer más."
+               data-en="Select a concept to learn more.">
+                Selecciona un concepto para conocer más.
+            </p>
+
+            <div class="lista-glosario">
+
+                <article class="tarjeta-concepto">
+                    <h3 data-es="HTML" data-en="HTML">HTML</h3>
+                    <span>Etiqueta &lt;html&gt;</span>
+                    <button onclick="abrirConcepto('html')"
+                        data-es="Ver concepto →" data-en="View concept →">Ver concepto →</button>
+                </article>
+
+                <article class="tarjeta-concepto">
+                    <h3 data-es="Encabezados" data-en="Headings">Encabezados</h3>
+                    <span data-es="Etiquetas" data-en="Tags">&lt;h1&gt; - &lt;h6&gt;</span>
+                    <button onclick="abrirConcepto('encabezados')"
+                        data-es="Ver concepto →" data-en="View concept →">Ver concepto →</button>
+                </article>
+
+                <article class="tarjeta-concepto">
+                    <h3 data-es="Párrafos" data-en="Paragraphs">Párrafos</h3>
+                    <span>Etiqueta &lt;p&gt;</span>
+                    <button onclick="abrirConcepto('parrafos')"
+                        data-es="Ver concepto →" data-en="View concept →">Ver concepto →</button>
+                </article>
+
+                <article class="tarjeta-concepto">
+                    <h3 data-es="Imágenes" data-en="Images">Imágenes</h3>
+                    <span>Etiqueta &lt;img&gt;</span>
+                    <button onclick="abrirConcepto('imagenes')"
+                        data-es="Ver concepto →" data-en="View concept →">Ver concepto →</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CSS -->
+        <section id="css" class="grupo-conceptos">
+            <h2>CSS</h2>
+            <p data-es="Selecciona un concepto para conocer más."
+               data-en="Select a concept to learn more.">
+                Selecciona un concepto para conocer más.
+            </p>
+
+            <div class="lista-glosario">
+
+                <article class="tarjeta-concepto">
+                    <h3>CSS</h3>
+                    <span data-es="Propiedad: style" data-en="Property: style">Propiedad: style</span>
+                    <button onclick="abrirConcepto('css')"
+                        data-es="Ver concepto →" data-en="View concept →">Ver concepto →</button>
+                </article>
+
+                <article class="tarjeta-concepto">
+                    <h3 data-es="Colores" data-en="Colors">Colores</h3>
+                    <span data-es="Propiedad: color" data-en="Property: color">Propiedad: color</span>
+                    <button onclick="abrirConcepto('colores')"
+                        data-es="Ver concepto →" data-en="View concept →">Ver concepto →</button>
+                </article>
+
+                <article class="tarjeta-concepto">
+                    <h3 data-es="Fondos" data-en="Backgrounds">Fondos</h3>
+                    <span data-es="Propiedad: background-color" data-en="Property: background-color">Propiedad: background-color</span>
+                    <button onclick="abrirConcepto('fondos')"
+                        data-es="Ver concepto →" data-en="View concept →">Ver concepto →</button>
+                </article>
+
+                <article class="tarjeta-concepto">
+                    <h3 data-es="Márgenes" data-en="Margins">Márgenes</h3>
+                    <span data-es="Propiedad: margin" data-en="Property: margin">Propiedad: margin</span>
+                    <button onclick="abrirConcepto('margenes')"
+                        data-es="Ver concepto →" data-en="View concept →">Ver concepto →</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- JAVASCRIPT -->
+        <section id="javascript" class="grupo-conceptos">
+            <h2>JavaScript</h2>
+            <p data-es="Selecciona un concepto para conocer más."
+               data-en="Select a concept to learn more.">
+                Selecciona un concepto para conocer más.
+            </p>
+
+            <div class="lista-glosario">
+
+                <article class="tarjeta-concepto">
+                    <h3>JavaScript</h3>
+                    <span data-es="Lenguaje de programación" data-en="Programming language">Lenguaje de programación</span>
+                    <button onclick="abrirConcepto('javascript')"
+                        data-es="Ver concepto →" data-en="View concept →">Ver concepto →</button>
+                </article>
+
+                <article class="tarjeta-concepto">
+                    <h3 data-es="Variables" data-en="Variables">Variables</h3>
+                    <span data-es="Palabras: let y const" data-en="Keywords: let and const">Palabras: let y const</span>
+                    <button onclick="abrirConcepto('variables')"
+                        data-es="Ver concepto →" data-en="View concept →">Ver concepto →</button>
+                </article>
+
+                <article class="tarjeta-concepto">
+                    <h3 data-es="Funciones" data-en="Functions">Funciones</h3>
+                    <span data-es="Palabra: function" data-en="Keyword: function">Palabra: function</span>
+                    <button onclick="abrirConcepto('funciones')"
+                        data-es="Ver concepto →" data-en="View concept →">Ver concepto →</button>
+                </article>
+
+                <article class="tarjeta-concepto">
+                    <h3 data-es="Condicionales" data-en="Conditionals">Condicionales</h3>
+                    <span data-es="Estructura: if / else" data-en="Structure: if / else">Estructura: if / else</span>
+                    <button onclick="abrirConcepto('condicionales')"
+                        data-es="Ver concepto →" data-en="View concept →">Ver concepto →</button>
+                </article>
+
+            </div>
+        </section>
+    </div>
+
+        <footer>
+            <p data-es="© 2026 TagBook. Todos los derechos reservados."
+               data-en="© 2026 TagBook. All rights reserved.">
+                © 2026 TagBook. Todos los derechos reservados.
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="TagBook.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi perfil - TagBook</title>
+    <link rel="stylesheet" href="TagBook.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h1 class="logo">TagBook</h1>
+
+        <nav>
+            <ul>
+                <li><a href="TagBook.html" data-es="Inicio" data-en="Home">Inicio</a></li>
+                <li><a href="TagBook-Perfil.html" class="activo" data-es="Perfil" data-en="Profile">Perfil</a></li>
+                <li><a href="TagBook-Glosario.html" data-es="Glosario" data-en="Glossary">Glosario</a></li>
+                <li><a href="TagBook-Apuntes.html" data-es="Apuntes" data-en="Notes">Apuntes</a></li>
+                <li><a href="TagBook-Configuración.html" data-es="Configuración" data-en="Settings">Configuración</a></li>
+                <li><a href="TagBook-Apariencia.html" data-es="Apariencia" data-en="Appearance">Apariencia</a></li>
+            </ul>
+        </nav>
+
+        <a href="index.html" class="cerrar-sesion" data-es="Cerrar Sesión" data-en="Log Out">
+            Cerrar Sesión
+        </a>
+    </aside>
+
+    <main class="contenido">
+
+        <header class="encabezado-perfil">
+            <h2 data-es="Mi perfil" data-en="My Profile">Mi perfil</h2>
+            <p data-es="Administra tu información y personaliza tu espacio en TagBook."
+               data-en="Manage your information and customize your space in TagBook.">
+                Administra tu información y personaliza tu espacio en TagBook.
+            </p>
+        </header>
+
+        <section class="perfil-presentacion">
+            <div class="foto-perfil">
+                <span>U</span>
+            </div>
+
+            <div class="datos-presentacion">
+                <h2 data-es="Nombre de usuario" data-en="Username">Nombre de usuario</h2>
+                <p data-es="¡Bienvenido a tu espacio personal!"
+                   data-en="Welcome to your personal space!">
+                    ¡Bienvenido a tu espacio personal!
+                </p>
+                <button data-es="Editar perfil" data-en="Edit Profile">Editar perfil</button>
+            </div>
+        </section>
+
+        <section class="seccion-perfil">
+            <h3 data-es="Información personal" data-en="Personal Information">
+                Información personal
+            </h3>
+
+            <div class="formulario-perfil">
+
+                <div>
+                    <label for="nombre" data-es="Nombre completo" data-en="Full Name">Nombre completo</label>
+                    <input type="text" id="nombre"
+                        placeholder="Escribe tu nombre"
+                        data-es-placeholder="Escribe tu nombre"
+                        data-en-placeholder="Enter your name">
+                </div>
+
+                <div>
+                    <label for="correo" data-es="Correo electrónico" data-en="Email Address">Correo electrónico</label>
+                    <input type="email" id="correo"
+                        placeholder="ejemplo@gmail.com">
+                </div>
+
+                <div>
+                    <label for="usuario" data-es="Nombre de usuario" data-en="Username">Nombre de usuario</label>
+                    <input type="text" id="usuario"
+                        placeholder="Tu nombre de usuario"
+                        data-es-placeholder="Tu nombre de usuario"
+                        data-en-placeholder="Your username">
+                </div>
+
+                <div>
+                    <label for="fecha" data-es="Fecha de nacimiento" data-en="Date of Birth">Fecha de nacimiento</label>
+                    <input type="date" id="fecha">
+                </div>
+
+                <div class="campo-descripcion">
+                    <label for="descripcion" data-es="Sobre mí" data-en="About Me">Sobre mí</label>
+                    <textarea id="descripcion"
+                        placeholder="Cuéntanos un poco sobre ti..."
+                        data-es-placeholder="Cuéntanos un poco sobre ti..."
+                        data-en-placeholder="Tell us a little about yourself..."></textarea>
+                </div>
+
+            </div>
+
+            <button class="boton-guardar"
+                data-es="Guardar cambios" data-en="Save Changes">
+                Guardar cambios
+            </button>
+        </section>
+
+        <section class="seccion-perfil">
+            <h3 data-es="Mi actividad en TagBook" data-en="My Activity on TagBook">
+                Mi actividad en TagBook
+            </h3>
+
+            <div class="estadisticas-perfil">
+                <article>
+                    <h2>0</h2>
+                    <p data-es="Conceptos consultados" data-en="Concepts Viewed">Conceptos consultados</p>
+                </article>
+
+                <article>
+                    <h2>0</h2>
+                    <p data-es="Apuntes creados" data-en="Notes Created">Apuntes creados</p>
+                </article>
+
+                <article>
+                    <h2>0</h2>
+                    <p data-es="Categorías exploradas" data-en="Categories Explored">Categorías exploradas</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion-perfil">
+            <h3 data-es="Mis preferencias" data-en="My Preferences">Mis preferencias</h3>
+
+            <div class="preferencias-perfil">
+
+                <a href="TagBook-Apariencia.html">
+                    <span data-es="Personalizar fondos" data-en="Customize Backgrounds">Personalizar fondos</span>
+                    <p data-es="Elige el estilo visual de tu espacio."
+                       data-en="Choose the visual style of your space.">
+                        Elige el estilo visual de tu espacio.
+                    </p>
+                </a>
+
+                <a href="TagBook-Apuntes.html">
+                    <span data-es="Mis apuntes" data-en="My Notes">Mis apuntes</span>
+                    <p data-es="Accede a tus notas personales."
+                       data-en="Access your personal notes.">
+                        Accede a tus notas personales.
+                    </p>
+                </a>
+
+            </div>
+        </section>
+
+        <footer>
+            <p data-es="© 2026 TagBook. Todos los derechos reservados."
+               data-en="© 2026 TagBook. All rights reserved.">
+                © 2026 TagBook. Todos los derechos reservados.
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="TagBook.js"></script>
+</body>
+</html>

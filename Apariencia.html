@@ -1,0 +1,95 @@
+<!DOCTYPE HTML>
+<HTML lang="es">
+<HEAD>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apariencia - TagBook</title>
+    <link rel="stylesheet" href="TagBook.css">
+</HEAD>
+
+<body>
+    <aside class="sidebar">
+        <h1 class="logo">TagBook</h1>
+        <nav>
+            <ul>
+                <li><a href="TagBook.html">Inicio</a></li>
+                <li><a href="TagBook-Perfil.html">Perfil</a></li>
+                <li><a href="TagBook-Glosario.html">Glosario</a></li>
+                <li><a href="TagBook-Apuntes.html">Apuntes</a></li>
+                <li><a href="TagBook-Configuración.html">Configuración</a></li>
+                <li><a href="Apariencia.html" class="activo">Apariencia</a></li>
+            </ul>
+        </nav>
+
+        <a href="TagBook.html" class="cerrar-sesion">
+            Volver al inicio
+        </a>
+    </aside>
+
+    <main class="contenido">
+        <h2>Personaliza tu espacio.</h2>
+        <p>En esta sección puedes personalizar la apariencia de TagBook.</p>
+
+        <section class="galeria-fondos">
+
+    <h3>Explora los fondos</h3>
+    <p>Encuentra un estilo que te guste para personalizar TagBook.</p>
+
+    <div class="lista-fondos">
+
+        <article class="tarjeta-fondo">
+            <img src="img/Hello Kitty.jpg" alt="Hello Kitty">
+            <h4>Kawaii</h4>
+            <p>Diseños tiernos y colores pastel.</p>
+            <button onclick="seleccionarFondo('img/Hello Kitty.jpg')">
+             Elegir fondo
+            </button>
+        </article>
+
+        <article class="tarjeta-fondo">
+            <img src="img/flores azules.jpg" alt="Fondo de flores azules">
+            <h4>Florales</h4>
+            <p>Flores y detalles naturales.</p>
+            <button onclick="seleccionarFondo('img/flores azules.jpg')">
+             Elegir fondo
+            </button>
+        </article>
+
+        <article class="tarjeta-fondo">
+            <img src="img/oceano-lindo.jpg" alt="Fondo de océano">
+            <h4>Océanos</h4>
+            <p>Inspirados en el mar y sus colores.</p>
+            <button onclick="seleccionarFondo('img/oceano-lindo.jpg')">
+             Elegir fondo
+            </button>
+        </article>
+
+        <article class="tarjeta-fondo">
+            <img src="img/Paisaje.jpg" alt="Fondo de paisaje">
+            <h4>Paisajes</h4>
+            <p>Lugares y paisajes relajantes.</p>
+            <button onclick="seleccionarFondo('img/Paisaje.jpg')">
+             Elegir fondo
+            </button>
+        </article>
+
+        <article class="tarjeta-fondo">
+            <img src="img/Astetik.jpg" alt="Fondo de estética">
+            <h4>Paisajes</h4>
+            <p>Lugares y paisajes relajantes.</p>
+            <button onclick="seleccionarFondo('img/Astetik.jpg')">
+             Elegir fondo
+            </button>
+        </article>
+
+    </div>
+
+    <footer>
+    <p>&copy; 2026 TagBook. Todos los derechos reservados.</p>
+    </footer>
+
+    </main>
+
+    <script src="TagBook.js"></script>
+</body>
+</HTML>
